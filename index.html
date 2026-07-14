@@ -1,0 +1,2355 @@
+ 
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adstecs -  Adstecs による3Dインテリアプランニング</title>
+
+    <meta property="og:title" content="Adstecs -  Adstecs による3Dインテリアプランニング" />
+    <meta property="og:image" content="product-images/furniture-and-interior-0874d-1.jpg" />
+    
+
+    <meta property="og:description" content="Adstecs について視覚的な計画による精度の向上 Adstecs." />
+    <meta name="description" content="Adstecs について視覚的な計画による精度の向上 Adstecs." />
+     
+
+    <link rel="shortcut icon" href="site-logo.png" type="image/x-icon" />
+    <link href="https://fonts.googleapis.com/css2?family=Murecho:wght@100..900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Calistoga&display=swap" rel="stylesheet" />
+
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        height: 100%;
+      }
+
+      img,
+      picture,
+      video,
+      canvas,
+      svg {
+        display: block;
+        max-width: 100%;
+      }
+
+
+      input,
+      button,
+      textarea,
+      select {
+        font: inherit;
+      }
+
+      p,
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        overflow-wrap: break-word;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+        font-family: 'Murecho', sans-serif !important;
+        direction: ltr;
+        font-size: 18px;
+        line-height: 1.5;
+      }
+
+      :root {
+        --container-sx: 100%;
+        --container-s: 540px;
+        --container-md: 720px;
+        --container-l: 960px;
+        --container-xl: 1140px;
+
+        --color-white: #fff;
+        --color-black: #000;
+
+        --color-background: #ffffff;
+        --color-text-primary: #000000;
+        --color-text-secondary: #999999;
+        --color-primary: rgb(177, 216, 183);
+        --color-primary-hover: #9ccfa8;
+        --color-surface: #f8f9fa;
+        --color-accent: #e9f5ef;
+        --color-gradient-bg: linear-gradient(to right, rgb(122, 94, 134) 0%, rgb(167, 94, 103) 51%, rgb(247, 123, 46) 100%);
+      }
+
+      .theme-1 {
+        --color-background: #fffef5;
+        --color-text-primary: #1b1b1b;
+        --color-text-secondary: #2a2a2a;
+        --color-primary: rgb(249, 171, 0);
+        --color-secondary: #e2683c;
+        --color-accent: #6f9553;
+        --color-surface: #e5ce60;
+
+        --color-cta-main: var(--color-primary);
+        --color-cta-main-hover: var(--color-secondary);
+        --color-cta-secondary: var(--color-secondary);
+        --color-cta-secondary-hover: #8c8c8c;
+
+        --color-gradient-bg: linear-gradient(
+          to right,
+          var(--color-accent) 0%,
+          var(--color-primary) 50%,
+          var(--color-secondary) 100%
+        );
+      }
+      .theme-2 {
+        --color-background: #f7fdf3;
+        --color-text-primary: #1f1f1f;
+        --color-text-secondary: #ffffff;
+        --color-primary: rgb(90, 158, 54);
+        --color-secondary: #357a99;
+        --color-accent: #3e5586;
+        --color-surface: #bcd696;
+
+        --color-cta-main: var(--color-primary);
+        --color-cta-main-hover: var(--color-secondary);
+        --color-cta-secondary: var(--color-secondary);
+        --color-cta-secondary-hover: var(--color-accent);
+
+        --color-gradient-bg: linear-gradient(
+          to right,
+          #3e5586 0%,
+          #5da8a0 33%,
+          #5a9e36 66%,
+          #71842c 100%
+        );
+      }
+      .theme-3 {
+        --color-background: #fce0d5;
+        --color-text-primary: #100102;
+        --color-text-secondary: #ffffff;
+        --color-primary: rgb(46, 188, 176);
+        --color-secondary: #559ca0;
+        --color-accent: #9b67a0;
+        --color-surface: #bdaeb5;
+
+        --color-cta-main: var(--color-primary);
+        --color-cta-main-hover: var(--color-secondary);
+        --color-cta-secondary: var(--color-secondary);
+        --color-cta-secondary-hover: var(--color-accent);
+
+        --color-gradient-bg: linear-gradient(
+          to right,
+          var(--color-surface) 0%,
+          var(--color-accent) 33%,
+          var(--color-secondary) 66%,
+          var(--color-primary) 100%
+        );
+      }
+      .theme-4 {
+        --color-background: #eff1e4;
+        --color-text-primary: #090606;
+        --color-text-secondary: #ffffff;
+        --color-primary: rgb(46, 189, 189);
+        --color-secondary: #537c8e;
+        --color-accent: #85583f;
+        --color-surface: #b8945f;
+
+        --color-cta-main: var(--color-primary);
+        --color-cta-main-hover: var(--color-secondary);
+        --color-cta-secondary: var(--color-secondary);
+        --color-cta-secondary-hover: var(--color-accent);
+
+        --color-gradient-bg: linear-gradient(
+          to right,
+          var(--color-surface) 0%,
+          var(--color-accent) 33%,
+          var(--color-secondary) 66%,
+          var(--color-primary) 100%
+        );
+      }
+      .theme-5 {
+        --color-background: #eff3e7;
+        --color-text-primary: #02060b;
+        --color-text-secondary: #ffffff;
+        --color-primary: rgb(111, 144, 96);
+        --color-secondary: #29663d;
+        --color-accent: #4b4756;
+        --color-surface: #c8bad8;
+
+        --color-cta-main: var(--color-primary);
+        --color-cta-main-hover: var(--color-secondary);
+        --color-cta-secondary: var(--color-secondary);
+        --color-cta-secondary-hover: var(--color-accent);
+
+        --color-gradient-bg: linear-gradient(
+          to right,
+          var(--color-surface) 0%,
+          var(--color-accent) 33%,
+          var(--color-secondary) 66%,
+          var(--color-primary) 100%
+        );
+      }
+      .btn-1 {
+        position: relative;
+        z-index: 1;
+        overflow: hidden;
+        border: unset;
+        border-radius: 15px;
+        box-shadow: 4px 8px 19px -3px rgba(0, 0, 0, 0.27);
+        color: var(--color-text-main);
+        background: var(--color-surface);
+        transition: all ease-in-out 250ms;
+        cursor: pointer;
+        font-weight: 700;
+        font-size: 16px;
+        padding: 13px 22px;
+
+        &::before {
+          content: '';
+          position: absolute;
+          top: 0;
+          left: 0;
+          height: 100%;
+          width: 0;
+          border-radius: 15px;
+          background-color: var(--color-cta-main);
+          z-index: -1;
+          transition: all ease-in-out 250ms;
+          box-shadow: 4px 8px 19px -3px rgba(0, 0, 0, 0.27);
+        }
+        &:hover {
+          color: var(--color-white);
+        }
+        &:hover::before {
+          width: 100%;
+        }
+      }
+      .btn-2 {
+        position: relative;
+        border: 2px solid var(--color-primary);
+        border-radius: 0.2em;
+        font-size: 20px;
+        background-color: transparent;
+        cursor: pointer;
+        overflow: hidden;
+        transition: 300ms cubic-bezier(0.83, 0, 0.17, 1);
+        padding: 13px 20px;
+
+        & span {
+          color: var(--color-primary);
+          position: relative;
+          z-index: 1;
+          transition: color 700ms cubic-bezier(0.83, 0, 0.17, 1);
+          font-weight: 700;
+        }
+
+        &::before,
+        &::after {
+          content: "";
+          position: absolute;
+          width: 150%;
+          aspect-ratio: 1/1;
+          border-radius: 50%;
+          background-color: var(--color-primary);
+          scale: 0;
+          translate: -50% -50%;
+          transition: 1000ms cubic-bezier(0.76, 0, 0.24, 1);
+        }
+
+        &::before {
+          top: 0;
+          left: 0;
+        }
+
+        &::after {
+          top: 100%;
+          left: 100%;
+        }
+
+        &:hover {
+          & span {
+            color:  var(--color-background);
+          }
+          &::before,
+          &::after {
+            scale: 1;
+          }
+        }
+
+        &:active {
+          scale: 0.98;
+          filter: brightness(0.9);
+        }
+      }
+      .btn-3 {
+        display: block;
+        border: 0px;
+        border-radius: 10px;
+        box-shadow: 0px 0px 14px -7px var(--color-text-main);
+        text-align: center;
+        text-transform: uppercase;
+        color: var(--color-white);
+        background-size: 200% auto;
+        background-image: linear-gradient(
+          45deg, var(--color-accent) 0%,
+          var(--color-surface) 51%,
+          var(--color-cta-secondary) 100%
+        );
+        transition: 0.5s;
+        cursor: pointer;
+        user-select: none;
+        touch-action: manipulation;
+        font-weight: 700;
+        padding: 13px 29px;
+
+        &:hover {
+          background-position: right center;
+          color: var(--color-text-primary);
+          box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.27);
+          text-decoration: none;
+        }
+
+        &:active {
+          transform: scale(0.95);
+        }
+      }
+      .btn-4 {
+        position: relative;
+        display: inline-block;
+        border: none;
+        box-shadow: 0 5px 15px var(--color-text-primary);
+        color: var(--color-text-alt);
+        font-family: "Segoe UI", sans-serif;
+        text-decoration:none;
+        background: linear-gradient(to bottom, var( --color-cta-main), var(--color-cta-secondary));
+        cursor: pointer;
+        animation: button-shimmer 2s infinite;
+        transition: 0.5s;
+        font-size: 20px;
+        padding: 13px 22px;
+        font-weight: 700;
+
+        &:hover {
+          background: linear-gradient(to bottom, var(--color-cta-secondary), var(--color-black));
+          animation: button-particles 1s ease-in-out infinite;
+          transform: translateY(-2px);
+          color:var(--color-text-secondary)
+        }
+        &:active {
+          transform: scale(0.95);
+          box-shadow: 0 2px 10px var(--color-shadow);
+        }
+
+        @keyframes button-shimmer {
+          0% {
+            background-position: left top;
+          }
+
+          100% {
+            background-position: right bottom;
+          }
+        }
+
+        @keyframes button-particles {
+          0% {
+            background-position: left top;
+          }
+
+          100% {
+            background-position: right bottom;
+          }
+        }
+      }
+      .btn-5 {
+        display: inline-block;
+        border: 2px solid var(--color-text-primary);
+        border-radius: 10px;
+
+        font-weight: bold;
+        text-align: center;
+        text-decoration: none;
+        color: var(--color-text-secondary, #fff);
+        cursor: pointer;
+
+        background-color: var(--color-cta-main);
+        box-shadow: 5px 5px 0px var(--color-text-primary);
+        transition: all 0.3s ease;
+
+        padding: 13px 22px;
+        font-size: 21px;
+
+        &:hover {
+          background-color: var(--color-background);
+          color: var(--color-cta-main);
+          border-color: var(--color-cta-main);
+          box-shadow: 5px 5px 0px var(--color-cta-main);
+        }
+
+        &:active {
+          background-color: var(--color-accent);
+          box-shadow: none;
+          transform: translateY(4px);
+        }
+      }
+
+      .container {
+        padding-inline: 15px;
+        margin-inline: auto;
+      }
+      @media screen and (min-width: 576px) {
+        .container {
+          max-width: var(--container-s);
+        }
+      }
+      @media screen and (min-width: 768px) {
+        .container {
+          max-width: var(--container-md);
+        }
+      }
+      @media screen and (min-width: 992px) {
+        .container {
+          max-width: var(--container-l);
+        }
+      }
+      @media screen and (min-width: 1200px) {
+        .container {
+          max-width: var(--container-xl);
+        }
+      }
+
+      .section-spaced {
+        background: var( --color-background);
+        padding: 41px 0;
+      }
+      @media screen and (min-width: 1200px) {
+        .section-spaced {
+          padding: 80px 0;
+        }
+      }
+      .bottom-spaced {
+        padding-bottom: calc(41px *2);
+      }
+      @media screen and (min-width: 1200px) {
+        .bottom-spaced  {
+          padding-bottom: calc(80px * 2);
+        }
+      }
+
+      .section-title {
+        color: var(--color-primary);
+        text-transform: uppercase;
+        font-weight: 500;
+        line-height: 1.2;
+        text-shadow: 0 0 1px var(--color-black);
+        font-size: 45px;
+        margin-bottom: 41px;
+      }
+      .section-subtitle {
+        color: var(--color-accent);
+        text-transform: uppercase;
+        margin: 0;
+        font-size: 12px;
+        letter-spacing: 0.1em;
+        font-weight: bold;
+        text-shadow: 0 0 1px var(--color-black);
+        font-size: 13px;
+      }
+      .centered-text {
+        text-align: center;
+      }
+
+
+      .main-header {
+        background: var(--color-background);
+
+        .header-gradient-bar {
+          background: var(--color-gradient-bg);
+          padding: 13px 0;
+
+          .contacts-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            .contact-link {
+              display: none;
+              color: var(--color-text-primary);
+              text-transform: uppercase;
+              text-decoration: none;
+              transition: all ease-in-out 0.2s;
+              font-size: 16px;
+            }
+            .contacts-icon {
+              width: 20px;
+              height: 20px;
+              transition: all ease-in-out 0.2s;
+            }
+          }
+
+          .phone-wrapper, .mail-wrapper {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            text-transform: none;
+            gap:  13px;
+
+            &:hover {
+              .contacts-icon {
+                fill: var(--color-background);
+              }
+              .contact-link {
+                color: var(--color-background);
+              }
+            }
+          }
+        }
+
+        .header-content-wrapper {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          padding: 20px 0;
+
+          .logo-wrapper {
+            width: 60%;
+            display: flex;
+            align-items: center;
+
+            .header-logo {
+              max-height: 40px;
+            }
+
+            .header-title {
+              text-decoration: none;
+              color: var(--color-text-main);
+              font-size: 13px;
+              padding-inline-start: 10px;
+
+              &:hover {
+                color: var(--color-cta-main);
+              }
+            }
+          }
+          .burger-menu {
+            position: relative;
+            width: 36px;
+            height: 28px;
+            display: block;
+            transition: all 0.3s ease-out;
+            cursor: pointer;
+
+
+            .bar {
+              transition: all 0.3s ease-out;
+              height: 4px;
+              width: 100%;
+              display: block;
+              background-color: var(--color-black);
+
+              &:nth-of-type(2) {
+                margin: 8px 0;
+              }
+            }
+          }
+          .burger-menu--closed {
+            transition-delay: 0.3s;
+
+            .bar:nth-of-type(2) {
+              width: 28px;
+              transition-property: margin, height, width;
+              transition-delay: 0.3s, 0.3s, 0s;
+            }
+
+            .bar:nth-of-type(3) {
+              width: 32px;
+            }
+
+
+            &:hover {
+              .bar:nth-of-type(2) {
+                width: 100%;
+              }
+
+              .bar:nth-of-type(3) {
+                width: 100%;
+              }
+            }
+          }
+
+          .burger-menu--opened {
+            padding-top: 12px;
+
+            .bar:nth-of-type(1) {
+              transform: rotate(45deg);
+              transition-delay: 0.3s;
+              height: 4px;
+            }
+
+            .bar:nth-of-type(2) {
+              opacity: 0;
+              height: 0;
+              margin: -4px 0;
+            }
+
+            .bar:nth-of-type(3) {
+              transform: rotate(-45deg);
+              transition-delay: 0.3s;
+              height: 4px;
+            }
+          }
+
+          .navigation-wrapper {
+            display: none;
+          }
+        }
+
+        .menu-navigation {
+          direction: initial;
+          position: fixed;
+          z-index: 10;
+          display: block;
+          right: -100%;
+          top: 0;
+          width: 80%;
+          height: 100%;
+          transition: all ease-in-out 0.2s;
+          background-color: var(--color-background);
+
+          .mobile-menu-overlay {
+            z-index: 10;
+            position: fixed;
+            width: 20%;
+            top: 0;
+            height: 100%;
+            right: -100%;
+            background-color: rgba(0, 0, 0, 0.48);
+          }
+
+          &.active {
+            right: 0;
+
+            .mobile-menu-overlay {
+              inset-inline-start: 0;
+            }
+          }
+
+
+          .mobile-navigation-container {
+            min-height: 80%;
+          }
+
+          .mobile-navigation-wrapper {
+            display: flex;
+            flex-direction: column;
+            height: 95%;
+            justify-content: flex-end;
+          }
+
+          .close-icon-wrapper {
+            display: flex;
+            justify-content: flex-end;
+            margin-top: 22px;
+
+
+            .close-icon {
+              fill: var(--color-primary);
+              cursor: pointer;
+            }
+          }
+
+          .nav-list {
+            padding: 0;
+            list-style-type: none;
+            margin: auto 0;
+
+            .nav-list-item {
+              margin-top: 20px;
+
+              &:first-child {
+                margin-top: 0;
+              }
+            }
+
+            .nav-list-link {
+              text-decoration: none;
+              color: var(--color-text-main);
+              cursor: pointer;
+              font-size: 25px;
+
+              &:hover {
+                color: var(--color-cta-main);
+              }
+            }
+          }
+
+          .header-contact-list {
+            margin: 0;
+            padding: 0;
+            list-style-type: none;
+
+            .header-contact-item {
+              margin-top: 20px;
+
+              &:first-child {
+                margin-top: 0;
+              }
+            }
+
+            .header-contact-link {
+              display: none;
+              text-decoration: none;
+              color: var(--color-cta-main);
+              cursor: pointer;
+              color: var(--color-text-main);
+              transition: all ease-in-out 0.2s;
+              font-size: 25px;
+              &:hover {
+                text-shadow:2px 2px 15px var(--color-text-main);
+              }
+            }
+          }
+        }
+
+        &.fixed-header {
+          position: fixed;
+          top: 0;
+          z-index: 20;
+          width: 100%;
+          box-shadow: 1px 1px 2px var(--color-black);
+
+          .header-gradient-bar {
+            display: none;
+          }
+        }
+      }
+      @media screen and (min-width: 768px) {
+        .main-header {
+          .header-gradient-bar {
+            .contacts-wrapper {
+              .contact-link {
+                display: inline-flex;
+              }
+            }
+          }
+        }
+      }
+      @media screen and (min-width: 992px) {
+        .main-header {
+          .header-content-wrapper {
+            .burger-menu {
+              display: none;
+            }
+
+            .logo-wrapper {
+              width: 30%;
+            }
+
+            .navigation-wrapper {
+              display: flex;
+
+              .nav-list {
+                width: 100%;
+                display: flex;
+                justify-content: space-between;
+                padding: 0;
+                list-style-type: none;
+                gap: 22px;
+
+                .nav-list-link {
+                  text-decoration: none;
+                  text-transform: uppercase;
+                  color: var(--color-text-primary);
+                  transition: all ease-in-out 0.2s;
+
+                  &:hover {
+                    color: var(--color-primary);
+                  }
+                }
+              }
+            }
+          }
+          .menu-navigation {
+            display: none;
+          }
+        }
+      }
+
+
+      .block-reasons {
+        background-color: var(--color-accent);
+
+        .reasons-list {
+          list-style-type: none;
+          padding: 0;
+          margin: 0;
+        }
+
+        .reason-item {
+          position: relative;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          border-radius: 20px;
+          box-shadow: 0px 0px 7px var(--color-background);
+          background: var(--color-surface);
+          margin-top: 37px;
+          padding: 100px 13px 13px;
+
+          &:first-child {
+            margin-top: 0;
+          }
+
+          .item-header {
+            margin-bottom: 20px;
+
+            .number-wrapper {
+              font-size: 120px;
+              position: absolute;
+              color: var(--color-background);
+              filter: opacity(0.4);
+              font-weight: 800;
+              text-shadow: 5px 5px 1px var(--color-cta-main);
+              inset-inline-start: 0;
+              top: 5%;
+              z-index: 1;
+            }
+
+            .text {
+              position: relative;
+              padding-top: 0;
+              z-index: 2;
+              color: var(--color-text-secondary);
+              text-shadow: 1px 1px 1px var(--color-text-primary);
+            }
+          }
+
+          .item-img {
+            border-radius: 10px;
+          }
+        }
+      }
+      @media screen and (min-width:  576px) {
+        .block-reasons {
+          .reasons-list {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            gap: 20px;
+          }
+
+          .reason-item {
+            margin-top: 0;
+            flex: 1 0 calc(45% - 20px);
+          }
+        }
+      }
+      @media screen and (min-width: 768px) {
+        .block-reasons {
+          .reasons-list {
+            gap: 29px;
+          }
+
+          .reason-item {
+            margin-top: 0;
+            flex: 1 0 calc(33.333% - 29px);
+          }
+        }
+      }
+
+      .block-hero {
+        position: relative;
+        display: flex;
+        min-height: calc(100vh - 41px);
+        padding: 70px 20px;
+        background: linear-gradient(rgba(255,255,255,0.1), rgba(255,255,255,0.4)), url("album/pictures_header_6a506a41100726.84318910.jpg");
+        background-size: cover;
+
+
+        .overlay {
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          background-color: rgba(0, 0, 0, 0.48);
+          pointer-events: none;
+        }
+        .text-wrapper {
+          position: relative;
+          z-index: 1;
+          height: 100%;
+          display: flex;
+          align-items: center;
+          flex-direction: column;
+          justify-content: center;
+
+          .main-title {
+            text-shadow: 1px 2px var(--color-black);
+            color: var(--color-cta-main);
+          }
+
+          .btn-order-form, .btn-order {
+            text-decoration: none;
+          }
+        }
+      }
+
+      .block-about-us {
+        .content-row {
+          display: flex;
+          justify-content: space-between;
+          flex-direction: column-reverse;
+
+
+          .column {
+            width: 100%;
+            margin-top: 58px;
+          }
+          .decor-wrapper {
+            width: 100%;
+            box-shadow: 1px 1px 35px var(--color-accent);
+
+            .img-about {
+              object-fit: cover;
+              height:  291px;
+              width: 100%;
+            }
+          }
+          .info-wrapper {
+            width: 100%;
+
+            .about-description {
+              line-height: 1.5;
+              font-size: 15px;
+            }
+          }
+        }
+      }
+      @media screen and (min-width: 992px) {
+        .block-about-us {
+          .content-row {
+            margin-top: 0;
+            flex-direction: row-reverse;
+
+
+            .column {
+              width: 45%;
+              margin-top: 0;
+            }
+          }
+        }
+      }
+
+      .block-benefits {
+        .grid-item {
+          display: flex;
+          position: relative;
+          justify-content: flex-end;
+          margin-top: 24px;
+
+          &:first-child {
+            margin-top: 0;
+          }
+
+          .benefit-number-wrapper {
+            position: absolute;
+            transform: rotate(-90deg) translateY(-20%);
+            top: 0;
+            inset-inline-start: 0;
+
+            .benefit-number {
+              display: flex;
+              align-items: center;
+              font-size: 40px;
+              font-weight: 800;
+              color: var(--color-primary);
+              text-shadow: 1px 1px 5px var(--color-accent);
+
+              &::before {
+                content: '';
+                display: inline-block;
+                height: 2px;
+                width: 30px;
+                background: var(--color-primary);
+                margin-inline-end: 10px;
+              }
+            }
+          }
+          .benefit-text {
+            width: 75%;
+            padding-inline-start: 29px;
+          }
+        }
+      }
+      @media screen and (min-width: 576px) {
+        .block-benefits {
+          .benefit-grid {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 22px;
+          }
+
+          .grid-item {
+            flex: 1 0 calc(45% - 22px);
+            margin-top: 0;
+
+            &:nth-child(2n) {
+              transform: translateY(41px);
+            }
+          }
+        }
+      }
+      @media screen and (min-width: 992px) {
+        .block-benefits {
+          .benefit-grid {
+            gap: 70px;
+          }
+
+          .grid-item {
+            flex: 1 0 calc(45% - 70px);
+
+            &:nth-child(2n) {
+              transform: translateY(41px);
+            }
+          }
+        }
+      }
+      @media screen and (min-width: 1200px) {
+        .block-benefits {
+          .benefit-grid {
+            gap: calc(70px * 2);
+          }
+
+          .grid-item  {
+            justify-content: center;
+
+            .benefit-number-wrapper {
+              transform: rotate(-90deg) translate(0%, 50%)
+            }
+            .benefit-text {
+              width: 55%;
+            }
+          }
+        }
+      }
+
+
+
+      .block-product {
+        position: relative;
+        background-image: url(assets/img/overlay-bg-2026-06-23_03-42-550.png);
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+
+
+        .content-row {
+          position: relative;
+          z-index: 1;
+          display: flex;
+          flex-direction: column;
+
+          .price-wrapper {
+            margin: 20px 0;
+
+            .price {
+              margin: 0;
+              font-size: 16px;
+            }
+          }
+
+          .image-wrapper .product-image {
+            border-radius: 20px;
+            object-fit: contain;
+            box-shadow: 2px 2px 6px var(--color-text-primary);
+          }
+
+          .col-title {
+            .divider {
+              margin: 24px 0;
+            }
+
+            .price-wrapper, .image-wrapper {
+              display: none;
+            }
+          }
+
+          .col-content {
+            display: flex;
+            flex-direction: column;
+
+            .content-img-wrapper {
+              display: flex;
+              flex-direction: column;
+            }
+          }
+        }
+      }
+      @media screen and (min-width: 768px) {
+        .block-product {
+          .content-row {
+            flex-direction: row;
+
+            .sticky-element-wrapper {
+              position: sticky;
+              top:20%;
+              display: block;
+            }
+
+            .col-title {
+              width: 50%;
+              padding: 0px 20px;
+
+              .section-title {
+                margin-top: 1rem;
+              }
+
+              .price-wrapper, .image-wrapper {
+                display: block;
+              }
+              .price-wrapper .price {
+                font-size: 21px;
+              }
+            }
+
+            .col-content {
+              display: flex;
+              width: 50%;
+              padding: 0px 20px;
+              flex-direction: column;
+
+              .content-img-wrapper {
+                display: none;
+              }
+            }
+          }
+        }
+      }
+
+
+      .block-tariff {
+        background: linear-gradient(rgba(255,255,255,0.1), rgba(255,255,255,0.4)), url("album/depictions_header_6a506a411007d9.88344133.jpg");
+        background-size: cover;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+
+        .tariff-card {
+          background: var(--color-background);
+          display: flex;
+          flex-direction: column;
+          box-shadow: 0px 0px  13px #000;
+          padding: 20px;
+          border-radius: 13px;
+          margin-top: 37px;
+
+          &:first-child {
+            margin-top: 0;
+          }
+
+          .card-header {
+            margin-bottom: 22px;
+          }
+
+          .tariff-name {
+            margin: 0;
+            text-align: center;
+            margin-bottom: 13px;
+            font-size: 21px;
+            color: var(--color-text-primary);
+          }
+
+          .tariff-price {
+            margin-top: 0;
+            text-align: center;
+            font-size: 16px;
+            color: var(--color-surface);
+
+            .colored {
+              font-size: 50px;
+              color: var(--color-primary);
+            }
+          }
+
+          .services-list {
+            margin: 0;
+            padding: 0;
+            list-style-type: none;
+          }
+
+          .service-item {
+            position: relative;
+            padding-left: 16px;
+            position: relative;
+            padding-left: 35px;
+            margin-top: 15px;
+
+            &:first-child {
+              margin-top: 0;
+            }
+
+
+            &::before {
+              content: "✓";
+              color: var(--color-surface);
+              left: 0px;
+              font-size: 20px;
+              top: -0.3rem;
+              position: absolute;
+            }
+          }
+
+
+          .btn-order {
+            display: block;
+            text-decoration: none;
+            margin-top: 37px;
+          }
+        }
+      }
+      @media screen and (min-width: 768px) {
+        .block-tariff {
+          display: flex;
+          flex-direction: column;
+
+          .tariff-wrapper {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            gap: 24px;
+          }
+
+          .tariff-card  {
+            flex: 1 0 calc(50% - 24px);
+            margin-top: 0;
+
+            .services-wrapper {
+              height: 100%;
+              display: flex;
+              flex-direction: column;
+              justify-content: space-between;
+            }
+          }
+        }
+      }
+      @media screen and (min-width: 992px) {
+        .block-tariff {
+          .tariff-wrapper {
+            gap: 10px;
+          }
+          .tariff-card  {
+            flex: 1 0 calc(33.333% - 10px);
+            transform: scale(0.8);
+
+            &.scaled {
+              transform: scale(1);
+            }
+          }
+        }
+      }
+
+
+      .block-questions {
+        background: var(--color-accent);
+
+        .section-title {
+          font-size: 37px;
+        }
+
+        .columns-container {
+          display: flex;
+          flex-direction: column;
+          max-width: 1200px;
+          margin: 0 auto;
+          padding: 20px;
+          gap: 24px;
+
+
+          .column {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            flex: 1;
+            gap: 24px;
+          }
+
+          .accordion-item {
+            border-radius: 4px;
+            overflow: hidden;
+            border: 1px solid;
+            position: relative;
+            background: var(--color-surface);
+
+            &:before {
+              content: '';
+              position: absolute;
+              top: 0;
+              right: 0;
+              bottom: 0;
+              left: 0;
+              background: var(--color-gradient-bg);
+              opacity: 0;
+              transition: opacity 0.5s ease, background-position 3s ease;
+              z-index: 0;
+              background-size: 200% 200%;
+              background-position: 0% 50%;
+            }
+
+            &.active {
+              color: var(--color-text-secondary);
+              box-shadow: 0px 0px 50px var(--color-surface);
+              background: none;
+
+              &:before {
+                opacity: 1;
+                animation: accordionGradientMove 2s ease-in-out forwards;
+              }
+
+              .accordion-header {
+                border-bottom: 1px solid var(--color-text-secondary);
+              }
+            }
+          }
+
+          .accordion-header {
+            position: relative;
+            padding: 13px;
+            cursor: pointer;
+            width: 100%;
+          }
+
+          .accordion-content {
+            position: relative;
+            padding: 0 13px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-out;
+          }
+
+          @keyframes accordionGradientMove {
+            0% {
+              background: var(--color-gradient-bg);
+              background-position: 0% 50%;
+              background-size: 200% 200%;
+            }
+            100% {
+              background: var(--color-gradient-bg);
+              background-position: 100% 50%;
+              background-size: 100% 100%;
+            }
+          }
+        }
+      }
+      @media screen and (min-width: 768px) {
+        .block-questions {
+          .section-title {
+            font-size: 45px;
+          }
+
+          .columns-container {
+            flex-direction: row;
+          }
+        }
+
+      }
+
+      .block-testimonials {
+        .slider-container {
+          position: relative;
+          overflow: hidden;
+
+          &.contained {
+            max-width: 1000px;
+          }
+        }
+        .slider-track {
+          display: flex;
+          gap: 50px;
+          transition: transform 0.4s ease-in-out;
+        }
+        .card {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          filter: contrast(1) drop-shadow(0px 0px 6px var(--color-text-primary));
+          flex-direction: column;
+          padding: 20px;
+
+          &.card-reversed {
+            flex-direction: column-reverse;
+          }
+
+          .card-header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+          }
+
+          .testimonial-avatar {
+            width: 60px;
+            border-radius: 50%;
+          }
+
+          .name {
+            text-transform: uppercase;
+            font-size: 20px;
+          }
+
+          .comment {
+            display: flex;
+            align-items: center;
+            height: 100%;
+            font-style: italic;
+            color: var(--color-white);
+            text-shadow: 1px 1px 1px var(--color-black);
+            background: var(--color-gradient-bg);
+            font-size: 16px;
+            padding: 29px;
+          }
+        }
+
+
+        .slider-control-wrapper {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+
+          &.dots {
+            text-align: center;
+            margin-top: 13px;
+          }
+
+          .dot {
+            display: inline-block;
+            height: 10px;
+            width: 10px;
+            background-color: var(--color-accent);
+            border-radius: 50%;
+            margin: 0 5px;
+            cursor: pointer;
+            transition: all ease-in-out 0.3s;
+          }
+
+          .dot.active {
+            width: 30px;
+            border-radius: 100px;
+            background-color: var(--color-cta-main);
+          }
+        }
+      }
+
+      .block-feedback {
+        background-image: url(assets/img/overlay-bg-2026-06-23_03-42-551.png);
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+
+        .section-title {
+          margin-top: 0;
+        }
+
+        .content-wrapper {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          flex-direction: column;
+        }
+
+        .map-row {
+          width: 100%;
+        }
+        .contact-row {
+          display: flex;
+          width: 100%;
+          gap: 37px;
+          padding: 37px 0;
+          flex-direction: column;
+
+          &:first-child {
+            margin-bottom: column;
+          }
+          .contact-form {
+            display: flex;
+            flex-direction: column;
+
+
+            & > *:not(:has(+ label)) {
+              margin-top: 24px;
+            }
+
+            & > label {
+              margin-top: 24px;
+            }
+
+            & > *:first-child {
+              margin-top: 0;
+            }
+
+            & > label:first-child,
+            & > *:not(:has(+ label)):first-child {
+              margin-top: 0;
+            }
+
+
+
+            & .input-user-block--control[type="text"],
+            & .input-user-block--control[type='number'],
+            & .textarea-user-block--control[type="text"],
+            & .input-user-block--control[type='tel'],
+            & .input-user-block--control[type='email'] {
+              border: none;
+              border-radius: 10px;
+              padding: 0.75rem 1rem;
+              background: var(--color-white);
+              box-shadow: 5px 5px 5px var(--color-accent);
+            }
+
+            & .textarea-user-block--control {
+              width: 100%;
+              resize: none;
+            }
+
+            .input-user-block--control:focus-visible,
+            .textarea-user-block--control {
+              border: none;
+              outline: none;
+            }
+
+            .form-l09-check-label {
+              font-size: 0.9rem;
+
+              a {
+                color: var(--color-text-primary);
+              }
+            }
+            & > * + * {
+              margin-top: 10px;
+            }
+          }
+
+          .contacts-wrapper {
+            background-color: var(--color-accent);
+            box-shadow: 0px 0px 20px var(--color-secondary);
+            padding: 20px;
+          }
+          .contact-title {
+            color: var(--color-text-secondary);
+            text-shadow: var(--color-text-primary);
+            font-size: 21px;
+          }
+
+          .contact-list {
+            padding: 0;
+            list-style-type: none;
+            padding: 20px;
+
+            .contact-list-item {
+              display: flex;
+              align-items: center;
+              margin-top:  20px;
+
+              &:first-child {
+                margin-top: 0;
+              }
+            }
+            .contact-icon {
+              stroke: var(--color-text-secondary);
+              fill: var(--color-text-secondary);
+              width: 30px;
+              min-width: 30px;
+              aspect-ratio: 1/1;
+              margin-inline-end: 20px;
+            }
+            .item-text, .contact-link {
+              color: var(--color-text-secondary);
+              text-decoration: none;
+              text-transform: uppercase;
+              white-space: normal;
+              word-break: break-all;
+              font-size: 13px;
+            }
+          }
+        }
+      }
+      @media screen and (min-width: 768px) {
+        .block-feedback{
+          .contact-row {
+            display: flex;
+            width: 100%;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-direction:  row;
+
+
+            .form-wrapper, .contacts-wrapper  {
+              flex: 1 0 40%;
+            }
+          }
+        }
+      }
+
+      .footer-main {
+        background: var(--color-gradient-bg);
+
+        .row-info {
+          display: flex;
+          flex-direction: column;
+
+
+          .col-title {
+            color: var(--color-text-secondary);
+            text-transform: uppercase;
+            font-size: 21px;
+            margin-bottom: 22px;
+          }
+
+          .col-info-about, .col-info-nav, .col-policy {
+            padding: 10px 0;
+          }
+
+          .nav-list, .policy-list {
+            list-style-type: none;
+            padding: 0;
+          }
+          .nav-list-item, .policy-list-item {
+            margin-top: 13px;
+
+            &:first-child {
+              margin-top: 0;
+            }
+          }
+          .nav-list-link, .policy-link {
+            color: var(--color-text-primary);
+            text-decoration: none;
+            transition: all ease-in-out 0.2s;
+
+            &:hover {
+              color: var(--color-text-secondary);
+            }
+          }
+        }
+        .divider {
+          height: 2px;
+          border: none;
+          background-color: var(--color-text-secondary);
+          margin: 41px 0;
+        }
+        .row-copyright {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          flex-direction: row;
+
+          .footer-logo-wrapper {
+            display: block;
+            width: auto;
+            height: 40px;
+            min-width: 50px;
+
+            .footer-logo {
+              width: 100%;
+              height: 100%;
+              object-fit: contain;
+            }
+          }
+
+          .copyright-text {
+            color: var(--color-text-primary);
+          }
+        }
+      }
+      @media screen and (min-width: 768px) {
+        .footer-main {
+          .row-info {
+            flex-direction: row;
+            gap:41px;
+
+
+            .col-info-about, .col-info-nav, .col-policy {
+              flex: 1 0 33.333%;
+              padding: 0 10px;
+            }
+            .col-info-nav {
+              flex: 1 1 33.333%;
+            }
+          }
+        }
+      }
+    </style>
+    
+  </head>
+  <body>
+    
+    <header class="main-header theme-4">
+      
+      <div class="container">
+        <div class="header-content-wrapper">
+          <div class="logo-wrapper">
+            <img src="site-logo.png" alt="" class="itemefg-class header-logo" />
+            <a href="./" class="header-title">Adstecs</a>
+          </div>
+          <div class="burger-menu burger-menu--closed">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+          </div>
+          <nav class="navigation-wrapper">
+            <ul class="nav-list">
+              <li class="nav-list-item">
+                <a href="./#aboutus" class="nav-list-link"> ホームページ </a>
+              </li>
+              <li class="nav-list-item">
+                <a href="./#aboutus" class="nav-list-link"> 我々について </a>
+              </li>
+              <li class="nav-list-item">
+                <a href="./#benefits" class="nav-list-link">
+                  私たちの利点
+                </a>
+              </li>
+                
+            </ul>
+          </nav>
+        </div>
+      </div>
+
+      <article class="menu-navigation">
+        <div class="mobile-menu-overlay"></div>
+        <div class="container mobile-navigation-container">
+          <div class="close-icon-wrapper">
+            <svg
+              class="close-icon"
+              width="64px"
+              height="64px"
+              viewBox="0 0 32 32"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+              <g
+                id="SVGRepo_tracerCarrier"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              ></g>
+              <g id="SVGRepo_iconCarrier">
+                <path
+                  d="M18.8,16l5.5-5.5c0.8-0.8,0.8-2,0-2.8l0,0C24,7.3,23.5,7,23,7c-0.5,0-1,0.2-1.4,0.6L16,13.2l-5.5-5.5 c-0.8-0.8-2.1-0.8-2.8,0C7.3,8,7,8.5,7,9.1s0.2,1,0.6,1.4l5.5,5.5l-5.5,5.5C7.3,21.9,7,22.4,7,23c0,0.5,0.2,1,0.6,1.4 C8,24.8,8.5,25,9,25c0.5,0,1-0.2,1.4-0.6l5.5-5.5l5.5,5.5c0.8,0.8,2.1,0.8,2.8,0c0.8-0.8,0.8-2.1,0-2.8L18.8,16z"
+                ></path>
+              </g>
+            </svg>
+          </div>
+          <nav class="mobile-navigation-wrapper">
+            <ul class="nav-list">
+              <li class="nav-list-item">
+                <a href="./" class="nav-list-link">ホームページ</a>
+              </li>
+              <li class="nav-list-item">
+                <a href="./#aboutus" class="nav-list-link"> 我々について </a>
+              </li>
+              <li class="nav-list-item">
+                <a href="./#benefits" class="nav-list-link">
+                  私たちの利点
+                </a>
+              </li>
+                
+            </ul>
+          </nav>
+        </div>
+      </article>
+    </header>
+    <main class="theme-4">
+      <section class="block-hero section-spaced">
+        <div class="overlay"></div>
+        <div class="container">
+          <div class="text-wrapper centered-text">
+            <h1 class="main-title">Adstecsへようこそ。私たちは高度な3Dビジュアライゼーション技術を駆使し、伝統的な家具やインテリアの設計を、詳細でインタラクティブな空間モデルへと進化させます。正確な技術と洗練された空間デザインの融合で、実現前にレイアウトや家具の配置、機能的な関係性を明確にご提案します。</h1>
+            <br />
+             
+          </div>
+        </div>
+      </section>
+      
+
+      <section class="block-reasons section-spaced">
+        <div class="container">
+          <h3 class="section-title centered-text">私たちのサイトにアクセスした主な要因:</h3>
+          <ul class="reasons-list">
+            <li class="reason-item">
+              <div class="item-header">
+                <span class="number-wrapper">01</span>
+                <p class="text">詳細でリアルな3Dモデルによる空間設計を体験したかったため。</p>
+              </div>
+              <img src="album/renders_gallery_6a506a41100809.51900991.jpg" alt="" class="item-img" />
+            </li>
+            <li class="reason-item">
+              <div class="item-header">
+                <span class="number-wrapper">02</span>
+                <p class="text">プロジェクトの効率的かつ正確な進行方法を知りたかったため。</p>
+              </div>
+              <img src="album/visuals_gallery_6a506a41100829.54076487.jpg" alt="" class="item-img" />
+            </li>
+            <li class="reason-item">
+              <div class="item-header">
+                <span class="number-wrapper">03</span>
+                <p class="text">専門家の意見を参考にしながら理想的なインテリア計画を立てたかったため。</p>
+              </div>
+              <img src="album/graphics_gallery_6a506a41100846.44047642.jpg" alt="" class="item-img" />
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="aboutus" class="block-about-us section-spaced">
+        <div class="container">
+          <div class="content-row">
+            <div class="column decor-wrapper">
+              <img src="album/renders_gallery_6a506a41100809.51900991.jpg" alt="" class="img-about" />
+            </div>
+            <div class="column info-wrapper">
+              <h3 class="section-title">我々について</h3>
+              <p class="about-description">当社の専門家チームは、お客様のニーズに合わせた革新的で効果的なソリューションを提供するためにたゆまぬ努力をしています。私たちは、期待を超え、お客様の成功に貢献する能力に誇りを持っています。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="benefits"
+        class="block-benefits section-spaced bottom-spaced"
+      >
+        <div class="container">
+          <h3 class="section-title centered-text">私たちの利点</h3>
+          <div class="content-wrapper">
+            <div class="benefit-grid">
+              <div class="grid-item">
+                <div class="benefit-number-wrapper">
+                  <span class="benefit-number">01</span>
+                </div>
+                <p class="benefit-text">高度な3Dビジュアライゼーション 最新技術を用いたリアルで詳細な空間モデルにより、設計の完成イメージを正確に把握できます。</p>
+              </div>
+              <div class="grid-item">
+                <div class="benefit-number-wrapper">
+                  <span class="benefit-number">02</span>
+                </div>
+                <p class="benefit-text">技術と美の融合 技術的な精度とインテリアの美的配慮を両立させ、機能的かつ魅力的な空間を創造します。</p>
+              </div>
+              <div class="grid-item">
+                <div class="benefit-number-wrapper">
+                  <span class="benefit-number">03</span>
+                </div>
+                <p class="benefit-text">専門的なコンサルティング 経験豊富な専門家がプロジェクトの全段階をサポートし、最適なソリューションを提案します。</p>
+              </div>
+              <div class="grid-item">
+                <div class="benefit-number-wrapper">
+                  <span class="benefit-number">04</span>
+                </div>
+                <p class="benefit-text">効率的なワークフロー 統一された設計プロセスにより、正確で調和の取れた空間設計をスムーズに実現します。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="product" class="block-product section-spaced">
+        <div class="container">
+          <div class="content-row">
+            <div class="col-title">
+              <div class="sticky-element-wrapper">
+                <h3 class="section-title"> Adstecs による3Dインテリアプランニング</h3>
+                <div class="divider">
+                  <hr />
+                </div>
+                <div class="additional-info-wrapper">
+                   
+                  <div class="image-wrapper">
+                    <img
+                      src="product-images/furniture-and-interior-0874d-1.jpg"
+                      class="product-image"
+                      alt=" Adstecs による3Dインテリアプランニング"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-content">
+              <div class="content-text"><p><strong> Adstecs について</strong><br><em>視覚的な計画による精度の向上</em><span></span></p><p> Adstecs 、高度な3次元プランニング手法を駆使した家具およびインテリアデザインサービスを専門としています。同社は、各プロジェクトに対し、技術的な正確さと日常生活におけるインテリアの活用方法に関する実践的な理解を融合させた、詳細な空間分析を通してアプローチします。従来の平面図だけに頼るのではなく、専門家は寸法、家具の配置、動線、構造的な関係性を視覚的に示すインタラクティブな3D表現を作成します。このプロセスにより、施工開始前にインテリアコンセプトをより明確に理解することができます。すべてのプロジェクトは、建築的特徴、素材の適合性、人間工学的原則、各エリアの意図された機能に細心の注意を払って開発されます。Adstecsは、プランニングに視覚化を統合することで、最終決定を下す前にあらゆる要素を複数の視点から検討できる、構造化されたデザイン Adstecs に貢献しています。</p><p><strong>立体デザイン</strong><br><em>インテリア全体を視覚化する</em></p><p>2次元図面から3次元ビジュアライゼーションへの移行は、インテリアレイアウトの理解を飛躍的に向上させました。Adstecs Adstecs 、空間をリアルな比率で再現するデジタルモデルを開発し、デザイナー、建築家、クライアントが家具、建築部材、装飾要素が環境内でどのように相互作用するかを観察できるようにしています。これらのモデルは、部屋の寸法、天井高、自然光の状況、動線などを正確に表現します。その結果、空間的な関係性を評価しやすくなり、計画段階における不確実性を低減できます。インタラクティブなビジュアライゼーションは、従来の図面を繰り返し修正することなく、複数のレイアウト案を比較検討することを可能にします。この体系的なアプローチにより、計画プロセス全体を通して一貫性を保ちながら、インテリア全体のより広い文脈の中で、すべてのデザイン要素を検討することができます。</p><p><strong>家具配置</strong><br><em>機能的なレイアウト開発</em></p><p>家具のプランニングは、個々の家具を選ぶだけにとどまりません。Adstecs Adstecs 、人間工学、アクセシビリティ、動線、そしてインテリア全体のバランスを考慮した包括的な配置プランを開発します。すべての家具は、快適な動線と床面積の効率的な利用を維持しながら、利用可能な空間の寸法に合わせて配置されます。プランニングプロセスでは、造り付け家具、可動家具、収納システム、照明器具、建築構造物間の相互作用を評価します。デジタルビジュアライゼーションにより、実際の作業を開始する前に、調整によって機能性が向上する可能性のある領域を特定できます。さまざまな構成を建設スケジュールに影響を与えることなく評価できるため、設計チームは仮定ではなく、実用的な要件に基づいて空間構成を洗練させることができます。この体系的な方法論は、視覚的な一貫性と運用効率の両方を維持するインテリアを実現します。</p><p><strong>インテリアソリューション</strong><br><em>形と機能のバランス</em></p><p>インテリアデザインにおいては、美観と実用性の綿密な調整が不可欠です。Adstecs Adstecs 、建築的特徴、家具の配置、素材、動線パターンが空間全体の機能性にどのように貢献するかを検証することで、各プロジェクトに取り組みます。3Dビジュアライゼーションは、個々のデザイン決定が周囲の環境にどのように影響を与えるかを明らかにすることで、この評価を支援します。プロポーション、クリアランス、視角、異なるエリア間の移行などは、統合されたデジタルモデル内で容易に評価できます。このプロセスにより、プロジェクト全体の一貫性を維持しながら、情報に基づいた調整が可能になります。完成したインテリアプランは、構造的な論理と日常的な使用目的の両方を反映した包括的なドキュメントとなります。このようなバランスの取れたプランニングは、視覚的な構成と機能的な組織が不必要な複雑さを伴わずに互いに補完し合う環境を実現します。</p><p><strong>プロフェッショナルコンサルタント</strong><br><em>技術的な知識と指導</em></p><p> Adstecs のコンサルタントは、家具プランニング、インテリア構成、空間ビジュアライゼーション、デザインコーディネーションにおける豊富な経験を有しています。彼らの役割は、建築情報の解釈、正確なデジタルモデルの開発、技術的な詳細の確認、そしてコンセプトと実際の実装要件との整合性の確保など多岐にわたります。プランニングプロセス全体を通して、コンサルタントは寸法、家具の互換性、動線パターン、設置に関する考慮事項を評価し、設計図書と完成したインテリアとの差異を最小限に抑えます。また、代替レイアウトの比較、技術的な特性の説明、使いやすさに影響を与える詳細の精緻化なども支援します。この協働プロセスにより、情報に基づいた意思決定が促進されるとともに、インテリア開発に関わるすべての関係者間の明確なコミュニケーションが維持されます。技術的なガイダンスは、主観的な解釈ではなく、正確性、実用性、そして綿密な調整に重点を置いています。</p><p><strong>計画ワークフロー</strong><br><em>体系的なプロジェクト開発</em></p><p> Adstecs が手掛けるすべてのプロジェクトは、計画プロセス全体を通して明確さを維持するために設計された体系的な手順に従います。部屋の寸法、建築上の特徴、想定される機能、家具の要件に関する初期情報が、デジタルモデルの基礎となります。構造フレームワークが確立されると、家具の配置、動線、照明コンセプト、素材の参照が視覚化に組み込まれます。継続的なレビューにより、プロジェクト全体の構成を損なうことなく、効率的に変更を加えることができます。設計の詳細が進展するにつれて、3次元環境は、プロポーション、アクセシビリティ、空間的な相互作用に関する視覚的なフィードバックを即座に提供します。この体系的なワークフローは、連続する計画段階間の一貫性を維持するのに役立ち、従来の技術図面のみを解釈する際に生じる可能性のある曖昧さを軽減します。</p><p> <strong> Adstecs 選ぶ理由</strong><br><em>綿密な計画による一貫性</em></p><p> Adstecs が採用する作業方法は、インテリア開発のあらゆる段階において、一貫性、技術的な精度、そして包括的な視覚化を重視しています。3次元プランニングにより、従来の表現方法よりも明確にデザインコンセプトを検討することができ、レイアウト、プロポーション、機能的な関係性を客観的に評価することが可能になります。家具の配置、建築要素、動線、素材の選択を綿密に調整することで、実用的な要件を反映した一貫性のあるプロジェクトドキュメントを作成できます。同社の多分野にわたるアプローチにより、コンサルタント、デザイナー、技術スペシャリストが共通の視覚環境の中で作業できるため、コミュニケーションが改善され、解釈の相違が軽減されます。構造化されたワークフローと正確なデジタルモデリングを組み合わせることで、  Adstecs 、機能性、空間構成、視覚的な一貫性のバランスを保ちながら、情報に基づいた設計決定を支援するインテリアプランニングソリューションを提供します。</p><p><strong>統合設計プロセス</strong><br><em>プロジェクト間の確実な連携</em></p><p>現代のインテリアプロジェクトでは、多くの場合、複数の専門分野が同じ空間フレームワーク内で連携して作業する必要があります。Adstecs Adstecs 、計画プロセス全体を通して3Dモデルを中心的な参照点として使用することで、この連携を支援します。デジタル環境により、建築の詳細、家具の配置、動線パターン、照明コンセプト、内装仕上げなどを個別にではなく、まとめて評価することが可能になります。この統合的な視点により、実施前に潜在的な矛盾点を特定でき、プロジェクト全体の整合性が向上します。すべての調整は共有ビジュアルモデルに反映されるため、参加者は個々の変更が周囲の要素や空間全体のバランスにどのような影響を与えるかを評価できます。その結果、技術的な正確性、機能的な構成、そして開発プロセスに関わるすべての関係者間の明確なコミュニケーションを維持しながら、計画されたインテリアの包括的なビューを示すドキュメントが作成されます。</p></div>
+              <div class="content-img-wrapper">
+                <img src="product-images/furniture-and-interior-0874d-1.jpg" class="product-image" alt=" Adstecs による3Dインテリアプランニング" />
+                 
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+
+      <section id="questions" class="block-questions section-spaced">
+        <div class="container wrapper accordion-main">
+          <h3 class="section-title centered-text">よくある質問</h3>
+          <div class="columns-container">
+            <div class="column">
+              <div class="accordion-item">
+                <div class="accordion-header">Adstecsのサービスはどのような種類のプロジェクトに対応していますか？</div>
+                <div class="accordion-content">
+                  <p>住宅、オフィス、商業施設など多様なインテリアプロジェクトに対応しており、お客様のニーズに合わせた設計を提供します。</p>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <div class="accordion-header">設計プロセスはどのように進行しますか？</div>
+                <div class="accordion-content">
+                  <p>初期相談からコンセプト設計、詳細設計、最終確認まで段階的に進め、一貫したワークフローで進行します。</p>
+                </div>
+              </div>
+            </div>
+            <div class="column">
+              <div class="accordion-item">
+                <div class="accordion-header">3Dビジュアライゼーションはどのように役立ちますか？</div>
+                <div class="accordion-content">
+                  <p>初期相談からコンセプト設計、詳細設計、最終確認まで段階的に進め、一貫したワークフローで進行します。</p>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <div class="accordion-header">専門的なコンサルタントはどのようにサポートしてくれますか？</div>
+                <div class="accordion-content">
+                  <p>技術的な面からデザインのアドバイスまで幅広く対応し、最適な空間づくりを総合的に支援します。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      <section id="testimonials" class="block-testimonials section-spaced">
+        <div class="container">
+          <h3 class="section-title centered-text">コメント</h3>
+          <div class="testimonial-slider slider-container">
+            <div class="slider-track">
+              <div class="card">
+                <div class="card-header">
+                  <img
+                    src="assets/img/avatar-00FM-0.webp"
+                    class="testimonial-avatar"
+                    alt=""
+                    draggable="false"
+                  />
+                  <div class="info-wrapper">
+                    <p class="name">山田太郎</p>
+                  </div>
+                </div>
+                <p class="comment">Adstecsの設計は細部までこだわりが感じられ、完成後の満足度が非常に高いです。</p>
+              </div>
+              <div class="card card-reversed">
+                <div class="card-header">
+                  <img
+                    src="assets/img/thumb-2026-06-25_03-42-55-0.webp"
+                    alt=""
+                    draggable="false"
+                    class="testimonial-avatar"
+                  />
+                  <div class="info-wrapper">
+                    <p class="name">佐々木愛</p>
+                  </div>
+                </div>
+                <p class="comment">家具の配置や空間の使い勝手を事前に確認できて、とても助かりました。</p>
+              </div>
+              <div class="card">
+                <div class="card-header">
+                  <img
+                    src="assets/img/avatar-00FM-1.webp"
+                    class="testimonial-avatar"
+                    alt=""
+                    draggable="false"
+                  />
+                  <div class="info-wrapper">
+                    <p class="name">佐藤健一</p>
+                  </div>
+                </div>
+                <p class="comment">3Dモデルでの提案がとても分かりやすく、安心してプロジェクトを進められました。</p>
+              </div>
+              <div class="card card-reversed">
+                <div class="card-header">
+                  <img
+                    src="assets/img/thumb-2026-06-25_03-42-55-1.webp"
+                    class="testimonial-avatar"
+                    alt=""
+                    draggable="false"
+                  />
+                  <div class="info-wrapper">
+                    <p class="name">高田美咲</p>
+                  </div>
+                </div>
+                <p class="comment">細かな要望にも丁寧に対応してくれ、期待以上の仕上がりでした。</p>
+              </div>
+            </div>
+            <div class="slider-control-wrapper"></div>
+          </div>
+        </div>
+      </section>
+
+
+      <script>
+        
+        const initResponsiveSlider = (
+          containerSelector,
+          controlsContainer,
+          controlsType = "dots",
+          breakpoints = { default: 1 }
+        ) => {
+          if (!containerSelector) return;
+          const container = document.querySelector(containerSelector);
+          if (!container) return;
+          const track = container.querySelector(".slider-track");
+          const controlsWrapper = document.querySelector(controlsContainer);
+          const cards = Array.from(track.children);
+          const slideGap = 50;
+          const direction = getComputedStyle(document.body).direction || "ltr";
+          const isRTL = direction === "rtl";
+          let currentIndex = 0;
+          let slidesPerPage = 1;
+          const calculateSlidesPerPage = () => {
+            const width = window.innerWidth;
+            let matched = breakpoints.default || 1;
+            Object.keys(breakpoints).forEach((bp) => {
+              const bpNum = parseInt(bp);
+              if (width >= bpNum && bp !== "default") {
+                matched = breakpoints[bp];
+              }
+            });
+            return matched;
+          };
+          const updateTrackWidth = () => {
+            slidesPerPage = calculateSlidesPerPage();
+            const totalGap = slideGap * (slidesPerPage - 1);
+            const cardWidth = (track.clientWidth - totalGap) / slidesPerPage;
+            cards.forEach((card) => {
+              card.style.minWidth = `${cardWidth}px`;
+            });
+          };
+          const updateSlider = () => {
+            const totalGap = slideGap * (slidesPerPage - 1);
+            const cardWidth = (track.clientWidth - totalGap) / slidesPerPage;
+            const maxIndex = cards.length - slidesPerPage;
+            currentIndex = Math.max(0, Math.min(currentIndex, maxIndex));
+            const offset = currentIndex * (cardWidth + slideGap);
+            track.style.transform = isRTL
+              ? `translateX(${offset}px)`
+              : `translateX(-${offset}px)`;
+            if (controlsType === "dots") {
+              container.querySelectorAll(".dot").forEach((dot, idx) => {
+                dot.classList.toggle("active", idx === currentIndex);
+              });
+            }
+            updateArrowState();
+          };
+          const updateArrowState = () => {
+            if (controlsType !== "arrows") return;
+            const leftArrow = controlsWrapper.querySelector(
+              '[data-direction="left"]'
+            );
+            const rightArrow = controlsWrapper.querySelector(
+              '[data-direction="right"]'
+            );
+            const maxIndex = cards.length - slidesPerPage;
+            if (!leftArrow || !rightArrow) return;
+            const atStart = currentIndex === 0;
+            const atEnd = currentIndex === maxIndex;
+            if (!isRTL) {
+              leftArrow.classList.toggle("disabled", atStart);
+              rightArrow.classList.toggle("disabled", atEnd);
+            } else {
+              leftArrow.classList.toggle("disabled", atEnd);
+              rightArrow.classList.toggle("disabled", atStart);
+            }
+          };
+          const updateControls = () => {
+            if (!controlsWrapper) return;
+            if (controlsType === "dots") {
+              controlsWrapper.classList.add("dots");
+              const pageCount = Math.max(1, cards.length - slidesPerPage + 1);
+              controlsWrapper.innerHTML = "";
+              for (let i = 0; i < pageCount; i++) {
+                const dot = document.createElement("span");
+                dot.classList.add("dot");
+                if (i === currentIndex) dot.classList.add("active");
+                dot.dataset.index = i;
+                dot.addEventListener("click", () => {
+                  currentIndex = parseInt(dot.dataset.index);
+                  updateSlider();
+                });
+                controlsWrapper.appendChild(dot);
+              }
+            }
+            if (controlsType === "arrows") {
+              controlsWrapper.innerHTML = `
+                <div class="arrow-icon-wrapper" data-direction="left">
+                  <svg class="slider-arrow-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M7 12L17 12M7 12L11 8M7 12L11 16" stroke="inherit" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div class="arrow-icon-wrapper" data-direction="right">
+                  <svg class="slider-arrow-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M17 12L7 12M17 12L13 16M17 12L13 8" stroke="inherit" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+              `;
+              controlsWrapper
+                .querySelectorAll(".arrow-icon-wrapper")
+                .forEach((arrow) => {
+                  arrow.addEventListener("click", () => {
+                    const directionAttr = arrow.dataset.direction;
+                    const maxIndex = cards.length - slidesPerPage;
+                    const isNext =
+                      (directionAttr === "right" && !isRTL) ||
+                      (directionAttr === "left" && isRTL);
+                    const isPrev = !isNext;
+                    if (isNext && currentIndex < maxIndex) {
+                      currentIndex++;
+                      updateSlider();
+                    }
+                    if (isPrev && currentIndex > 0) {
+                      currentIndex--;
+                      updateSlider();
+                    }
+                  });
+                });
+            }
+          };
+          let startX = 0;
+          track.addEventListener("touchstart", (e) => {
+            startX = e.touches[0].clientX;
+          });
+          track.addEventListener("touchend", (e) => {
+            const endX = e.changedTouches[0].clientX;
+            const diff = startX - endX;
+            if (diff > 50 && currentIndex < cards.length - slidesPerPage) {
+              currentIndex++;
+              updateSlider();
+            }
+            if (diff < -50 && currentIndex > 0) {
+              currentIndex--;
+              updateSlider();
+            }
+          });
+          const handleResize = () => {
+            updateTrackWidth();
+            currentIndex = Math.min(currentIndex, cards.length - slidesPerPage);
+            updateControls();
+            updateSlider();
+          };
+          window.addEventListener("resize", handleResize);
+          handleResize();
+        };
+        initResponsiveSlider(
+          ".testimonial-slider",
+          ".slider-control-wrapper",
+          "dots",
+          { default: 1, 540: 2, 992: 3 }
+        );
+
+        const checkFeedBackBlock = () => {
+          const feedbackContentRow = document.querySelector(
+            ".feedback-contact-row"
+          );
+          if (!feedbackContentRow) return;
+          if (!feedbackContentRow.children.length) {
+            const blockFeedback = document.querySelector(".block-feedback");
+            blockFeedback.style.display = "none";
+          }
+        };
+        checkFeedBackBlock();
+
+        const headerBtn = document.querySelector(".btn-order-form");
+        const feedbackSection = document.querySelector(".block-feedback");
+        const isFormHref = headerBtn.getAttribute("href");
+        console.log(isFormHref);
+        if (!feedbackSection & (isFormHref === "#feedback")) {
+          headerBtn.style.display = "none";
+          return;
+        }
+      </script>
+      
+
+      <section id="feedback" class="transactionhi-link block-feedback section-spaced">
+        <div class="container">
+          <h5 class="section-subtitle centered-text">ご注文はこちら</h5>
+          <h3 class="section-title centered-text">私達に書く</h3>
+          <div class="content-wrapper">
+            
+            <div class="feedback-contact-row contact-row">
+               
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    
+    <footer class="footer-main section-spaced theme-4">
+      <div class="container">
+        <div class="row-info">
+          <div class="col-info-about">
+            <div class="col-title">我々について</div>
+            <p>Adstecsは、家具とインテリアデザインの新たな価値を創造する企業です。私たちの特徴は、最新の3Dビジュアライゼーション技術を活用し、空間設計をより具体的かつインタラクティブに表現することにあります。これにより、お客様は完成前に空間のイメージを正確に把握でき、実装時の誤差やイメージのすれ違いを防止します。経験豊富なコンサルタント陣が、設計の技術的側面と美的感覚のバランスを保ちつつ、効率的なワークフローを通じて一貫性のある空間ソリューションを提供。住宅から商業施設まで多様なプロジェクトに対応し、最適な設計提案を実現しています。</p>
+          </div>
+          <div class="col-info-nav">
+            <div class="col-title">航法</div>
+            <nav>
+              <ul class="nav-list">
+                <li class="nav-list-item">
+                  <a href="./" class="nav-list-link"> ホームページ </a>
+                </li>
+                <li class="nav-list-item">
+                  <a href="./#aboutus" class="nav-list-link"> 我々について </a>
+                </li>
+                <li class="nav-list-item">
+                  <a href="./#benefits" class="nav-list-link">
+                    私たちの利点
+                  </a>
+                </li>
+                 
+              </ul>
+            </nav>
+          </div>
+          <div class="col-policy">
+            <ul class="policy-list">
+              <li class="policy-list-item">
+                <a class="policy-link" href="terms-of-service.html">規約と条件</a>
+              </li>
+              <li class="policy-list-item">
+                <a class="policy-link" href="Privacy.html">プライバシーポリシー</a>
+              </li>
+              <li class="policy-list-item">
+                <a class="policy-link" href="disclaimer.html">
+                  免責 事項
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <hr class="divider discountno--column" />
+        <div class="row-copyright">
+          <a href="./" class="footer-logo-wrapper">
+            <img src="site-logo.png" class="footer-logo" />
+          </a>
+          <p class="copyright-text">
+            ©
+            <span>2026</span>
+            Adstecs
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const initMenus = () => {
+          const burgerMenu = document.querySelector(".burger-menu");
+          const sideMenu = document.querySelector(".menu-navigation");
+          const closeIconInside = document.querySelector(".close-icon");
+          const mobileMenuOverlay = document.querySelector(
+            ".mobile-menu-overlay"
+          );
+          if (!burgerMenu && !sideMenu) return;
+          burgerMenu.addEventListener("click", () => {
+            burgerMenu.classList.toggle("burger-menu--closed");
+            burgerMenu.classList.toggle("burger-menu--opened");
+            sideMenu.classList.toggle("active");
+          });
+          closeIconInside.addEventListener("click", () => {
+            burgerMenu.classList.toggle("burger-menu--closed");
+            burgerMenu.classList.toggle("burger-menu--opened");
+            sideMenu.classList.toggle("active");
+          });
+          mobileMenuOverlay.addEventListener("click", (e) => {
+            burgerMenu.classList.toggle("burger-menu--closed");
+            burgerMenu.classList.toggle("burger-menu--opened");
+            sideMenu.classList.toggle("active");
+          });
+
+          const handleResponsiveBehavior = () => {
+            const isDesktop = window.matchMedia("(min-width: 1024px)").matches;
+            if (isDesktop & sideMenu.classList.contains("active")) {
+              sideMenu.classList.toggle("active");
+            }
+            if (
+              !isDesktop & burgerMenu.classList.contains("burger-menu--opened")
+            ) {
+              sideMenu.classList.toggle("active");
+            }
+          };
+
+          handleResponsiveBehavior();
+          window.addEventListener("resize", handleResponsiveBehavior);
+        };
+        initMenus();
+
+        const initHeaderScrollWatcher = () => {
+          const header = document.querySelector(".main-header");
+          const gradientBar = document.querySelector(".header-gradient-bar");
+
+          if (!gradientBar) {
+            header.classList.add("fixed-header");
+            return;
+          }
+
+          if (!header || !gradientBar) return;
+          const barHeight = gradientBar.offsetHeight;
+
+          if (!gradientBar) {
+            header.classList.add("fixed-header");
+            return;
+          }
+          const handleScroll = () => {
+            if (window.scrollY >= barHeight) {
+              header.classList.add("fixed-header");
+            } else {
+              header.classList.remove("fixed-header");
+            }
+          };
+          handleScroll();
+          window.addEventListener("scroll", handleScroll);
+        };
+
+        initHeaderScrollWatcher();
+
+        const setUpAccordions = () => {
+          document.querySelectorAll(".accordion-header").forEach((button) => {
+            button.addEventListener("click", () => {
+              const item = button.parentElement;
+              const content = button.nextElementSibling;
+              const isOpen = item.classList.contains("active");
+
+              document.querySelectorAll(".accordion-item").forEach((item) => {
+                item.classList.remove("active");
+              });
+              document
+                .querySelectorAll(".accordion-content")
+                .forEach((content) => {
+                  content.style.maxHeight = null;
+                });
+
+              if (!isOpen) {
+                item.classList.add("active");
+                content.style.maxHeight = content.scrollHeight + "px";
+              }
+            });
+          });
+        };
+        setUpAccordions();
+
+
+      });
+    </script>
+     
+    
+    
+    
+  </body>
+</html>
+
